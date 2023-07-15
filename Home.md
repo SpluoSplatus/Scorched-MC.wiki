@@ -13,16 +13,14 @@ Datapack Version: [Download](https://www.planetminecraft.com/data-pack/spellboun
 _This wiki is currently a work in progress, more is to be added soon!_
 
 **Structures**
-
-- [Desert Pyramid](https://github.com/SpluoSplatus/scorched-mc/wiki/commands)
-- [Badlands Pyramid](https://github.com/SpluoSplatus/scorched-mc/wiki/Weapon-Crafting)
-- [Desert/Badlands Well](https://github.com/SpluoSplatus/scorched-mc/wiki/Nether-Staffs)
+- [Desert Pyramid](https://github.com/SpluoSplatus/Scorched-MC/wiki/desert-pyramid)
+- [Badlands Pyramid](https://github.com/SpluoSplatus/Scorched-MC/wiki/badlands-pyramid)
+- [Desert/Badlands Well](https://github.com/SpluoSplatus/Scorched-MC/wiki/desert-and-badlands-pyramid)
 
 **Mibs**
-- [Dagger](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Dagger)
 
 ***
 
-_This wiki was created 11/2/2022_
+_This wiki was created 7/15/2023_
 
-_Created by SpluoSplatus#4730_
+_Created by limesplatus_
