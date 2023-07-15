@@ -17,7 +17,16 @@ _This wiki is currently a work in progress, more is to be added soon!_
 - [Badlands Pyramid](https://github.com/SpluoSplatus/Scorched-MC/wiki/badlands-pyramid)
 - [Desert/Badlands Well](https://github.com/SpluoSplatus/Scorched-MC/wiki/desert-and-badlands-pyramid)
 
-**Mibs**
+**Mobs**
+- [Sandcrawler](https://github.com/SpluoSplatus/Scorched-MC/wiki/sandcrawler)
+- [Sandcrab](https://github.com/SpluoSplatus/Scorched-MC/wiki/sandcrab)
+- [Pyramid Golem](https://github.com/SpluoSplatus/Scorched-MC/wiki/pyramid-golem)
+
+**Items**
+- [Cactus Juice](https://github.com/SpluoSplatus/Scorched-MC/wiki/cactus-juice)
+
+**Worldgen**
+- [Worldgen](https://github.com/SpluoSplatus/Scorched-MC/wiki/worldgen)
 
 ***
 
