@@ -1,7 +1,5 @@
 Welcome to the Scorched wiki!
 
-![image](https://github.com/SpluoSplatus/scorched-mc/assets/67127955/78c52331-03c7-43e2-bf97-f772200ded80)
-
 Scorched adds small additions to Deserts and Badlands. It aims to maintain the difficulty of these biomes, but reward the player for treading through them. It also provides new ways to survive in these biomes so if you were to spawn in one, you wouldn't be totally doomed.
 
 
