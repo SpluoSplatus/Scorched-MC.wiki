@@ -4,10 +4,7 @@ Welcome to the Scorched wiki!
 
 Scorched adds small additions to Deserts and Badlands. It aims to maintain the difficulty of these biomes, but reward the player for treading through them. It also provides new ways to survive in these biomes so if you were to spawn in one, you wouldn't be totally doomed.
 
-
-Mod Version: [Download](https://www.curseforge.com/minecraft/mc-mods/spellbound-weapons)
-
-Datapack Version: [Download](https://www.planetminecraft.com/data-pack/spellbound-weapons-minecraft-items-expansion/)
+Datapack Version: [Download](https://modrinth.com/datapack/scorched)
 
 # **Pages**
 _This wiki is currently a work in progress, more is to be added soon!_
