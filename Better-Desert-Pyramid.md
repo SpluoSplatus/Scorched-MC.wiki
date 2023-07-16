@@ -26,4 +26,8 @@ From a stairway below the Center Room you can enter the pyramid's basement, whic
 
 # Loot
 
-In total the structure has 4 loot chests. Common items like sand, iron, gold and gunpowder can be found and some rarer items like diamond, enchanted books, and Dune Armor Trims can be found.
+In total the structure has 4 loot chests. Common items like sand, iron, gold and gunpowder can be found, and some rarer items like diamond, enchanted books, and Dune Armor Trims can be found.
+
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/333aa9e4-cef7-4210-bd9b-594285bfe402)
+
+*Loot found in a Desert Pyramid chest*
