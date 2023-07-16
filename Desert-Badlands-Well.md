@@ -29,3 +29,7 @@ Most Lush well caves also contain a concentrated section of ore blocks, so explo
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/5131e395-d29d-4ef5-b383-220931c45524)
 
 *A well cave pocket. To the left is the normal variant (3/4 chance) and to the right is the lush variant (1/4 chance)*
+
+# Technical
+
+**Structure ID:** `scorched:desert_pyramid`
