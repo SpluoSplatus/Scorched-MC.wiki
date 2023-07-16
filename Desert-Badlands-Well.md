@@ -1,3 +1,5 @@
+<- [Home](https://github.com/SpluoSplatus/Scorched-MC/wiki/home)
+
 # About
 
 The vanilla Desert Well has been revamped in Scorched with 9 new variants and a well shaft that leads to a cave below. Additionally, Desert Wells can now also generate in Badlands, with their respective red sandstone blocks.
@@ -5,6 +7,8 @@ The vanilla Desert Well has been revamped in Scorched with 9 new variants and a 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/665f044a-6ebb-4c86-83cb-4f11d8a4a3a6)
 
 *The revamped Desert/Badlands Well*
+
+*** ***
 
 # Layout
 
