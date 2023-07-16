@@ -16,8 +16,6 @@ Inside the well you'll find a shaft that leads to a cave below. The shaft can be
 
 ### Well Cave:
 At the bottom of the well shaft, you'll find a small cave pocket, filled with lots of coal, gold, and iron ore. If a cave system overlaps the cave pocket, an entrance between the two will be created.
-### TNT Trapped Rooms:
-To the left and right of the Center Room are TNT trapped rooms. The TNT inside explodes 1 second after being ignited by the pressure plates in the room. At the end of the rooms you'll find a chest with a Frame Piece.
 
 # Lush Well Cave
 
