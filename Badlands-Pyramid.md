@@ -22,17 +22,17 @@ To the back of the Center Room to the right is a path that leads to the pyramids
 ### Basement
 From a stairway below the Center Room you can enter the pyramid's basement, which contains 4 hanging loot chests above lava and guarded by a Golem that shoots super heated lasers. You'll also find a room with a mummy and a totem of undying.
 
-![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/89c2fc3f-5247-4997-9e45-16e390fe0794)
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/93266630-bad1-4cd9-8195-388f0a6d6503)
 
 *Inside the Badlands Pyramid basement*
 
 # Loot
 
-In total the structure has 4 loot chests. Common items like sand, iron, gold and gunpowder can be found, and some rarer items like diamond, enchanted books, and Dune Armor Trims can be found.
+In total the structure has 4 loot chests. Common items like red sand, iron, gold and gunpowder can be found, and some rarer items like diamond, enchanted books can be found. One totem of undying is guaranteed in every Badlands Pyramid's basement inside a room with a mummy.
 
-![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/333aa9e4-cef7-4210-bd9b-594285bfe402)
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/35ff0eac-5fb5-4399-8e36-25be48017a4a)
 
-*Loot found in a Desert Pyramid chest*
+*Loot found in a Badlands Pyramid chest*
 
 # Technical
 
