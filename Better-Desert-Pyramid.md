@@ -8,9 +8,6 @@ Desert pyramids in Scorched have received a magical overhaul, with a longer and 
 
 *The overhauled Desert Pyramid with its exterior and interior*
 
-### Structure ID:
-`scorched:desert_pyramid`
-
 # Layout
 
 ### Center Room
@@ -36,3 +33,7 @@ In total the structure has 4 loot chests. Common items like sand, iron, gold and
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/333aa9e4-cef7-4210-bd9b-594285bfe402)
 
 *Loot found in a Desert Pyramid chest*
+
+
+### Structure ID:
+`scorched:desert_pyramid`
