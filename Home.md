@@ -10,7 +10,7 @@ Datapack Version: [Download](https://modrinth.com/datapack/scorched)
 _This wiki is currently a work in progress, more is to be added soon!_
 
 **Structures**
-- [Desert Pyramid](https://github.com/SpluoSplatus/Scorched-MC/wiki/desert-pyramid)
+- [Desert Pyramid](https://github.com/SpluoSplatus/Scorched-MC/wiki/Better-Desert-Pyramid)
 - [Badlands Pyramid](https://github.com/SpluoSplatus/Scorched-MC/wiki/badlands-pyramid)
 - [Desert/Badlands Well](https://github.com/SpluoSplatus/Scorched-MC/wiki/desert-and-badlands-pyramid)
 
