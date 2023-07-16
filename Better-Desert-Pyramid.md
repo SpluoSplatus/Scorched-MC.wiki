@@ -34,6 +34,7 @@ In total the structure has 4 loot chests. Common items like sand, iron, gold and
 
 *Loot found in a Desert Pyramid chest*
 
+# Technical
 
 ### Structure ID:
 `scorched:desert_pyramid`
