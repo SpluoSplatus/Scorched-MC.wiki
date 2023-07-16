@@ -21,3 +21,7 @@ Right before entering the Center Room, two paths left and right lead to the two 
 ### Basement:
 From a stairway below the Center Room you can enter the pyramid's basement, which contains 4 loot chests protected by bindings. These bindings can be shattered by positioning yourself behind the binding and having the Golem shoot the binding, revealing the chest inside.
 
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/b65e72a4-8458-40b9-8eed-29dedb900019)
+
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/fe26942e-ca2a-44d9-9f45-158feaab40a1)
+
