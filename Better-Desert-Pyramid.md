@@ -4,7 +4,7 @@ Desert pyramids in Scorched have received a magical overhaul, with a longer and 
 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/61e237e3-a101-416f-abaf-1f0e8a71fa21)
 
-*The overhauled Desert Pyramid and an 2D overhead view of it*
+*The overhauled Desert Pyramid with its exterior and interior*
 
 # Layout
 
@@ -22,3 +22,4 @@ From a stairway below the Center Room you can enter the pyramid's basement, whic
 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/89c2fc3f-5247-4997-9e45-16e390fe0794)
 
+*Inside the Desert Pyramid basement*
