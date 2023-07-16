@@ -8,7 +8,8 @@ Desert pyramids in Scorched have received a magical overhaul, with a longer and 
 
 *The overhauled Desert Pyramid with its exterior and interior*
 
-**Structure ID:** `scorched:desert_pyramid`
+### Structure ID:
+`scorched:desert_pyramid`
 
 # Layout
 
