@@ -8,7 +8,6 @@ The vanilla Desert Well has been revamped in Scorched with 9 new variants and a 
 
 *The revamped Desert/Badlands Well*
 
-*** ***
 
 # Layout
 
