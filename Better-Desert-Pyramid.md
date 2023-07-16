@@ -2,10 +2,9 @@
 
 Desert pyramids in Scorched have received a magical overhaul, with a longer and more interesting experience than vanilla desert pyramids. They maintain a similar exterior design, but the interior has been reworked into a multi-room, puzzle and combat structure.
 
-![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/b3e5cdea-8c67-430d-8f45-e6a17785bf3a)
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/61e237e3-a101-416f-abaf-1f0e8a71fa21)
 
-
-*The overhauled Desert Pyramid with its exterior and interior*
+*The overhauled Desert Pyramid and an 2D overhead view of it*
 
 # Layout
 
@@ -21,7 +20,5 @@ Right before entering the Center Room, two paths left and right lead to the two 
 ### Basement:
 From a stairway below the Center Room you can enter the pyramid's basement, which contains 4 loot chests protected by bindings. These bindings can be shattered by positioning yourself behind the binding and having the Golem shoot the binding, revealing the chest inside.
 
-![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/b65e72a4-8458-40b9-8eed-29dedb900019)
-
-![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/fe26942e-ca2a-44d9-9f45-158feaab40a1)
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/89c2fc3f-5247-4997-9e45-16e390fe0794)
 
