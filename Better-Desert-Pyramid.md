@@ -18,7 +18,7 @@ To the left and right of the Center Room are TNT trapped rooms. The TNT inside e
 Right before entering the Center Room, two paths left and right lead to the two side towers of the pyramid and then to a room with a spawner. When nearing the spawner, 4 armed husk will appear. When defeated, you'll receive a Frame Piece.
 
 ### Basement:
-From a stairway below the Center Room you can enter the pyramid's basement, which contains 4 loot chests protected by bindings. These bindings can be shattered by positioning yourself behind the binding and having the Golem shoot the binding, revealing the chest inside.
+From a stairway below the Center Room you can enter the pyramid's basement, which contains 4 loot chests protected by bindings and guarded by a Golem that shoots heated lasers. These bindings can be shattered by positioning yourself behind the binding and having the Golem shoot the binding, revealing the chest inside.
 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/89c2fc3f-5247-4997-9e45-16e390fe0794)
 
