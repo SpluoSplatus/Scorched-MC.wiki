@@ -9,7 +9,7 @@ Desert pyramids in Scorched have received a magical overhaul, with a longer and 
 # Layout
 
 ### Center Room:
-The center of the pyramid, entered through the front entrance. At the back of the room you'll find three item frames, which when filled with all 3 Frame Pieces will aim lasers at the center ground, ignite it, and explode, opening the way to the basement.
+The center of the pyramid, entered through the front entrance. At the back of the room you'll find three item frames, which when filled with all 3 Frame Pieces scattered through the structure will aim lasers at the center ground, ignite it, and explode, opening the way to the basement. To the right of the frame pieces you'll find some decorated pots and suspicious sand blocks, which can be brushed with the Brush item to uncover loot.
 
 ### TNT Trapped Rooms:
 To the left and right of the Center Room are TNT trapped rooms. The TNT inside explodes 1 second after being ignited by the pressure plates in the room. At the end of the rooms you'll find a chest with a Frame Piece.
