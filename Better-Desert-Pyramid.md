@@ -1,3 +1,5 @@
+<- [Home](https://github.com/SpluoSplatus/Scorched-MC/wiki/home)
+
 # About
 
 Desert pyramids in Scorched have received a magical overhaul, with a longer and more interesting experience than vanilla desert pyramids. They maintain a similar exterior design, but the interior has been reworked into a multi-room, puzzle and combat structure.
@@ -5,6 +7,8 @@ Desert pyramids in Scorched have received a magical overhaul, with a longer and 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/61e237e3-a101-416f-abaf-1f0e8a71fa21)
 
 *The overhauled Desert Pyramid with its exterior and interior*
+
+*** ***
 
 # Layout
 
