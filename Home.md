@@ -4,7 +4,6 @@ Welcome to the Scorched wiki!
 
 Scorched adds small additions to Deserts and Badlands. It aims to maintain the difficulty of these biomes, but reward the player for treading through them. It also provides new ways to survive in these biomes so if you were to spawn in one, you wouldn't be totally doomed.
 
-### History
 *Concepted together with [Naomi](https://modrinth.com/user/naomi), [_humanoid](https://modrinth.com/user/_humanoid), [Apollo](https://modrinth.com/user/Apollo), and [MidasDaEpik](https://modrinth.com/user/MidasDaEpik). A lot of ideas came from them, so check out their own amazing projects.*
 
 Datapack Version: [Download](https://modrinth.com/datapack/scorched)
