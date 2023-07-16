@@ -1,0 +1,39 @@
+<- [Home](https://github.com/SpluoSplatus/Scorched-MC/wiki/home)
+
+# About
+
+The Badlands Pyramid is a larger variant of the overhauled Desert Pyramids found in Badlands and filled with fire. This pyramid is also filled with better loot and a totem of undying.
+
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/4444817c-aaf6-4da0-84f5-87f405affe1a)
+
+*The fiery Badlands Pyramid with its exterior and interior*
+
+# Layout
+
+### Center Room
+The center of the pyramid, entered through the front entrance. At the back of the room you'll find three item frames, which when filled with all 3 Frame Pieces scattered through the structure will aim lasers at the ground and explode it, opening the way to the basement.
+
+### Tower Rooms
+To the left and right of the Center Room are Tower Rooms filled with fire. These consist of short fire parkour sections with a Frame Piece obtained at the top of the tower.
+
+### Blaze Combat Room
+To the back of the Center Room to the right is a path that leads to the pyramids top. Here after pulling a lever, a high health blaze is spawned. When defeated, a Frame Piece is dropped.
+
+### Basement
+From a stairway below the Center Room you can enter the pyramid's basement, which contains 4 hanging loot chests above lava and guarded by a Golem that shoots super heated lasers. You'll also find a room with a mummy and a totem of undying.
+
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/89c2fc3f-5247-4997-9e45-16e390fe0794)
+
+*Inside the Badlands Pyramid basement*
+
+# Loot
+
+In total the structure has 4 loot chests. Common items like sand, iron, gold and gunpowder can be found, and some rarer items like diamond, enchanted books, and Dune Armor Trims can be found.
+
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/333aa9e4-cef7-4210-bd9b-594285bfe402)
+
+*Loot found in a Desert Pyramid chest*
+
+# Technical
+
+**Structure ID:** `scorched:desert_pyramid`
