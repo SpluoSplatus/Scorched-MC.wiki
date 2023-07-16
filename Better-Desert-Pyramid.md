@@ -8,16 +8,16 @@ Desert pyramids in Scorched have received a magical overhaul, with a longer and 
 
 # Layout
 
-### Center Room:
+### Center Room
 The center of the pyramid, entered through the front entrance. At the back of the room you'll find three item frames, which when filled with all 3 Frame Pieces scattered through the structure will aim lasers at the ground and explode it, opening the way to the basement. To the right of the frame pieces you'll find a decorated pot and suspicious sand blocks, which can be brushed with the Brush item to uncover loot.
 
-### TNT Trapped Rooms:
+### TNT Trapped Rooms
 To the left and right of the Center Room are TNT trapped rooms. The TNT inside explodes 1 second after being ignited by the pressure plates in the room. At the end of the rooms you'll find a chest with a Frame Piece.
 
-### Husk Combat Room:
+### Husk Combat Room
 Right before entering the Center Room, two paths left and right lead to the two side towers of the pyramid and then to a room with a spawner. When nearing the spawner, 4 armed husk will appear. When defeated, you'll receive a Frame Piece.
 
-### Basement:
+### Basement
 From a stairway below the Center Room you can enter the pyramid's basement, which contains 4 loot chests protected by bindings and guarded by a Golem that shoots heated lasers. These bindings can be shattered by positioning yourself behind the binding and having the Golem shoot the binding, revealing the chest inside.
 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/89c2fc3f-5247-4997-9e45-16e390fe0794)
