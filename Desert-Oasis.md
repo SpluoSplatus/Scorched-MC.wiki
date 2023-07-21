@@ -5,3 +5,5 @@ The Desert Oasis is a sub-biome of the Desert biome, filled with lush azalea tre
 Flowers, including lilacs, white tulips, orange tulips, pink tulips and alliums can generate in the Desert Oasis sub-biome.
 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/9ab10c5c-a4c3-4176-9479-b98451da1a8c)
+
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/062fc7f1-26a3-4f73-b54d-0cdcfe3d1a2b)
