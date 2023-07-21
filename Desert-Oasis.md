@@ -1,6 +1,6 @@
 # About
 
-The Desert Oasis is a sub-biome of the Desert biome, filled with lush azalea trees, flowers, water, and clay. It provides players a great source of wood in the vast, dry desert enviornment.
+The Desert Oasis is a rare, sub-biome of the Desert biome, filled with lush azalea trees, flowers, water, and clay. It provides players a great source of wood in the vast, dry desert enviornment.
 
 Flowers, including lilacs, white tulips, orange tulips, pink tulips and alliums can generate in the Desert Oasis sub-biome.
 
