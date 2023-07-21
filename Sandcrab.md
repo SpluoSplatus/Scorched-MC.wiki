@@ -10,7 +10,7 @@ Sandcrabs are tiny critters that hide in the sand on beaches. They can be hard t
 Sandcrabs will remain silent and still in the ground until they are uncovered. Whilst hiding, block breaking particles will have a 15% chance of appearing 20 times a second. Breaking the block the Sandcrab is in will make the Sandcrab jump out of the sand with items.
 
 ### Out of Sand
-Sandcrabs technically have 40.0HP (20 hearts) but they'll actually perish after taking just 10.0HP of damage (5 hearts). They move at a slow speed along the ground and even slower in water. Sandcrabs float in water.
+Sandcrabs technically have 40.0HP (20 hearts) but they'll actually perish after taking just 10.0HP of damage (5 hearts). They move at a slow speed along the ground and even slower in water. Sandcrabs float in water. Like any other mob, they can be placed in a boat or minecart.
 
 # Variants
 
