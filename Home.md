@@ -25,7 +25,7 @@ _This wiki is currently a work in progress, more is to be added soon!_
 - [Cactus Juice](https://github.com/SpluoSplatus/Scorched-MC/wiki/cactus-juice)
 
 **Worldgen**
-- [Worldgen](https://github.com/SpluoSplatus/Scorched-MC/wiki/worldgen)
+- [Desert Oasis](https://github.com/SpluoSplatus/Scorched-MC/wiki/Desert-Oasis)
 
 
 ***
