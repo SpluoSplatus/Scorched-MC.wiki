@@ -19,3 +19,12 @@ Sandcrabs can be found in 5 different colors. These variants are purely visual, 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/5ba4e7f5-5945-4c16-97e7-881a0c81ada1)
 
 An image of the 5 Sandcrab variants: Red, Yellow, Green, Blue, and Magenta.
+
+# Loot
+
+Sandcrabs hand you items when finding their hiding spot. Common items that can be found are items like arrows, bones, coal, and iron ingots, but sometimes a Sandcrab may hand you a rare item, like a nautilus shell or enchanted tool.
+
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/d277cc0f-3580-4ea7-9fb7-954f35440f4c)
+
+*An image of loot obtained from 10 Sandcrabs*
+
