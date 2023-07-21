@@ -1,3 +1,5 @@
+<- [Home](https://github.com/SpluoSplatus/Scorched-MC/wiki/home)
+
 # About
 
 Sandcrawlers are a variant of Spiders that spawn in desert and badlands biomes. They move slow on ground but can burrow into the sand to move much faster.
