@@ -4,4 +4,4 @@ Cactus Juice is a food/consumable item in Scorched that fills 2 hunger points an
 
 To make it, drop 6 cactus, 6 sugar, and a water bottle in a water cauldron and Cactus Juice will be created.
 
-![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/b9da3609-9097-4bb7-b0f7-4147af260335)
+![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/5d31b000-ab01-402b-af98-ee42eb2787f3)
