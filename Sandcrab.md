@@ -28,5 +28,5 @@ Sandcrabs hand you items when finding their hiding spot. Common items that can b
 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/d277cc0f-3580-4ea7-9fb7-954f35440f4c)
 
-*An image of loot obtained from 10 Sandcrabs*
+*An image of loot obtained from **10 Sandcrabs***
 
