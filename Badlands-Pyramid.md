@@ -28,7 +28,11 @@ From a stairway below the Center Room you can enter the pyramid's basement, whic
 
 # Loot
 
-In total the structure has 4 loot chests. Common items like red sand, iron, gold and gunpowder can be found, and some rarer items like diamond, enchanted books can be found. One totem of undying is guaranteed in every Badlands Pyramid's basement inside a room with a mummy.
+The loot to the structure is found in the basement of the pyramid after assembling all 3 frame pieces. In total the structure has 4 loot chests. Common items like red sand, iron, gold and gunpowder can be found, and some rarer items like diamonds, enchanted books, and the Chirp music disc can be found.
+
+A totem of undying is guaranteed in every Badlands Pyramid basement in the coffin room.
+
+Guaranteed in at least one loot chest you'll find a Dune Armor Trim. Every other chest has a 1/2 chance of having a Dune Armor Trim.
 
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/35ff0eac-5fb5-4399-8e36-25be48017a4a)
 
