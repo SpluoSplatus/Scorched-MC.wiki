@@ -22,6 +22,9 @@ Right before entering the Center Room, two paths left and right lead to the two 
 ### Basement
 From a stairway below the Center Room you can enter the pyramid's basement, which contains 4 loot chests protected by bindings and guarded by a Golem that shoots heated lasers. These bindings can be shattered by positioning yourself behind the binding and having the Golem shoot the binding, revealing the chest inside.
 
+### Entrance Buried Behavior
+If the entrance of the pyramid is blocked by terrain, a hole will be carved through the terrain to allow entry into the pyramid.
+
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/89c2fc3f-5247-4997-9e45-16e390fe0794)
 
 *Inside the Desert Pyramid basement*
@@ -40,3 +43,4 @@ Guaranteed in at least one loot chest you'll find a Dune Armor Trim. Every other
 # Technical
 
 **Structure ID:** `scorched:desert_pyramid`
+
