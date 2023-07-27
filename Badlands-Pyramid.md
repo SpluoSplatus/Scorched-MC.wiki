@@ -22,6 +22,9 @@ To the back of the Center Room to the right is a path that leads to the pyramids
 ### Basement
 From a stairway below the Center Room you can enter the pyramid's basement, which contains 4 hanging loot chests above lava and guarded by a Golem that shoots super heated lasers. You'll also find a room with a mummy and a totem of undying.
 
+### Entrance Buried Behavior
+If the entrance of the pyramid is blocked by terrain, a hole will be carved through the terrain to allow entry into the pyramid.
+
 ![image](https://github.com/SpluoSplatus/Scorched-MC/assets/67127955/93266630-bad1-4cd9-8195-388f0a6d6503)
 
 *Inside the Badlands Pyramid basement*
