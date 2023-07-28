@@ -2,7 +2,7 @@
 
 Wooded Badlands in Scorched have been turned into a much more interesting biome. Here, you'll find vegetation like bushes, fallen logs, and a new Dark Oak Tree type that you can grow yourself. Small open areas of terracotta without trees can also occasionally be found
 
-### Regrowing the Badlands Dark Oak Tree
+### Badlands Dark Oak Tree
 
 The new Badlands Dark Oak Tree is a tree you can grow yourself. To grow one, place a dark oak sapling and drop 1 red sand ontop of it in item form. You can also grow it without red sand simply by placing a dark oak sapling in a Wooded Badlands biome.
 
