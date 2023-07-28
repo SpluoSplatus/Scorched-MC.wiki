@@ -26,6 +26,7 @@ _This wiki is currently a work in progress, more is to be added soon!_
 
 **Worldgen**
 - [Desert Oasis](https://github.com/SpluoSplatus/Scorched-MC/wiki/Desert-Oasis)
+- [Improved Wooded Badlands](https://github.com/SpluoSplatus/Scorched-MC/wiki/Improved-Wooded Badlands)
 
 
 ***
