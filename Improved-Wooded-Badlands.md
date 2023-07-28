@@ -1,0 +1,1 @@
+Wooded Badlands in Scorched have become much more interesting. Bushes, Fallen Logs, and a new Dark Oak Tree new populate the region.
