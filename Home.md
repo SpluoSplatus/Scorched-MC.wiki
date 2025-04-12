@@ -14,7 +14,7 @@ _This wiki is currently a work in progress, more is to be added soon!_
 **Structures**
 - [Desert Pyramid](https://github.com/SpluoSplatus/Scorched-MC/wiki/Better-Desert-Pyramid)
 - [Badlands Pyramid](https://github.com/SpluoSplatus/Scorched-MC/wiki/badlands-pyramid)
-- [Desert/Badlands Well](https://github.com/SpluoSplatus/Scorched-MC/wiki/desert-and-badlands-pyramid)
+- [Desert/Badlands Well](https://github.com/SpluoSplatus/Scorched-MC/wiki/Desert-Badlands-Well)
 
 **Mobs**
 - [Sandcrawler](https://github.com/SpluoSplatus/Scorched-MC/wiki/sandcrawler)
